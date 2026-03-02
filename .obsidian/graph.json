@@ -1,0 +1,37 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": true,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"External Quizzes\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16719669
+      }
+    },
+    {
+      "query": "path:Tags  ",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.279158004158,
+  "lineSizeMultiplier": 0.904463357588358,
+  "collapse-forces": false,
+  "centerStrength": 0.535343035343035,
+  "repelStrength": 10.2949584199584,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.13873223932666026,
+  "close": true
+}
