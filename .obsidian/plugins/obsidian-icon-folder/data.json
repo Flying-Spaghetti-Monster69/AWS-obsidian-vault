@@ -6,9 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "LiFileXcorner",
-      "LiAlbum",
-      "LiTags"
+      "LiBookTemplate",
+      "LiArchive",
+      "LiGroup",
+      "◀",
+      "LiScreenShare"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -33,6 +35,11 @@
     "useInternalPlugins": false
   },
   "Tags": "LiTags",
-  "SAA - External Quizzes": "LiAlbum",
-  "SAA - Reinforcement Topics": "LiFileXcorner"
+  "Screenshots questions": "LiScreenShare",
+  "Drafts - extras": "◀",
+  "Categories": "LiGroup",
+  "Reinforcement Topics": "LiFileXcorner",
+  "External Quizzes": "LiAlbum",
+  "Quizzes": "LiArchive",
+  "Templates": "LiBookTemplate"
 }

@@ -1,0 +1,10 @@
+{
+  "auto-moc:add-missing-linked-mentions": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "A"
+    }
+  ]
+}

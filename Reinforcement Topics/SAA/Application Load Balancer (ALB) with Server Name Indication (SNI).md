@@ -1,5 +1,6 @@
 **Related:** [[AWS ELB]], [[AWS ACM]]
 **Quizzes Related:** [[SAA - Udemy - Exam 4 maarek]]
+**Category:** 
 
 ☁️ **Mental Model:** ==SNI== is like a receptionist in a shared office building who asks for the specific company you are visiting _before_ handing you a visitor badge, ensuring you get the right company's security clearance even though everyone enters through the same front door.
 
@@ -30,7 +31,7 @@ graph LR
 - **Microservices Routing via Hostname:** When routing traffic to various microservices using completely different base URLs while maintaining strict, individual HTTPS certificates for each.
     
 - **SaaS Multi-Tenancy:** Providing secure custom vanity domains for different tenants routing through your primary application load balancer.
-    
+
 
 > [!TIP] Exam "Trigger" Keywords 🎯
 > 

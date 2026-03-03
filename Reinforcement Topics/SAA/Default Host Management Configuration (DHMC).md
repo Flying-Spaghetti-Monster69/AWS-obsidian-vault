@@ -1,5 +1,6 @@
 **Related:** [[AWS Systems Manager]], [[AWS IAM]]
 **Quizzes Related:** [[SAA - Udemy - Exam 3 maarek]]
+**Categories:** [[Operational Excellence]], [[Security & Identity]]
 
 ☁️ **Mental Model:** Default Host Management Configuration is like an ==automatic building maintenance pass==—instead of stopping every employee to check their ID and hand them a special maintenance badge (modifying individual IAM roles), the building automatically recognizes everyone in the building and allows the maintenance crew to work in the background without interrupting anyone's daily tasks.
 
@@ -33,7 +34,6 @@ graph TD
 - **Simplifying Administrative Overhead:** When a company wants newly launched EC2 instances to be automatically managed by SSM from day one without manual configuration.
     
 - **Centralized Compliance:** Enforcing baseline inventory collection and patch management across an entire AWS account or Organization automatically.
-    
 
 > [!TIP] Exam "Trigger" Keywords 🎯
 > 

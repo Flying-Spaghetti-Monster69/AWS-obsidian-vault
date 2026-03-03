@@ -29,3 +29,11 @@ VIF?
 - (correct) equal cost multipath routing (28)
 
 (36) (61) (53) (53) (4) 10 (33) 19 (45) (-43) 46
+
+# quiz 5
+
+- can you fucking use ASG in multiple regions? (37)
+- Difference between elasticache redis and memchaced (6)
+- standby vs replica Aurora instances (21)
+- public IP and metadata command inside an EC2 [56]
+33, 37 

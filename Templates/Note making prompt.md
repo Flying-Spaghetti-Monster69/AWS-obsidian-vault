@@ -27,8 +27,7 @@ Template to follow:
 ...
 
 >[!TIP] Exam "Trigger" Keywords 🎯
->
-Keyword 1 → [Why it points here]
+>Keyword 1 → [Why it points here]
 >
 >Keyword 2 → [Why it points here]
 

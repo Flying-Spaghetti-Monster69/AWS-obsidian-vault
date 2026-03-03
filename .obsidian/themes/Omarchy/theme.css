@@ -30,8 +30,8 @@
   --interactive-accent-hover: #9999bc;
 
   /* Muted text */
-  --text-muted: #8b8ba8;
-  --text-faint: #8b8ba8;
+  --text-muted: color-mix(in srgb, #ffffff 70%, transparent);
+  --text-faint: color-mix(in srgb, #ffffff 55%, transparent);
 
   /* Code */
   --code-normal: #B2C6DE;

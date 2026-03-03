@@ -1,5 +1,6 @@
 **Related:** [[Amazon SQS]]
 **Quizzes Related:** [[SAA - Udemy - Exam 3 maarek]]
+**Categories:** [[Decoupling Systems]] [[Cost Optimization]]
 
 ☁️ Mental Model: Amazon SQS Long Polling is like telling a waiter, "Don't come back to my table until my food is ready," instead of having them repeatedly check on you every five seconds when there's nothing to serve.
 
@@ -35,7 +36,7 @@ sequenceDiagram
 - **Cost Optimization:** When your queue has idle periods and you want to reduce the cost of constant, empty polling requests.
     
 - **Immediate Processing:** When you want consumers to process messages the exact millisecond they arrive, rather than waiting for the next polling cycle to begin.
-    
+
 
 > [!TIP] Exam "Trigger" Keywords 🎯
 > 

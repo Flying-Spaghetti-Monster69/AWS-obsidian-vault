@@ -1,5 +1,6 @@
 **Related:** [[Amazon EC2]], [[Amazon SQS]], [[Amazon EC2 Auto Scaling]]
 **Quizzes Related:** [[SAA - Udemy - Exam 3 maarek]]
+**Categories:** [[Decoupling Systems]], [[Unpredictable Traffic]]
 
 **Mental Model:** Using a target tracking policy with a backlog-per-instance metric is like a grocery store manager who decides to open new checkout lanes based on ==how many people are waiting per open cashier==, rather than just the total number of people inside the store.
 ### 🧠 The Concept

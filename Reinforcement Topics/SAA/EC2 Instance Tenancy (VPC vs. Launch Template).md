@@ -1,5 +1,6 @@
 **Related:** [[Amazon EC2]], [[Amazon VPC]], 
 **Quizzes Related:** [[SAA - Udemy - Exam 3 maarek]]
+**Compliance:** [[Compliance]]
 
 **Mental Model:** Instance Tenancy is like booking a hotel stay: `default` means you get a standard room in a shared building, but if _either_ you (the Launch Template) specifically request a private villa, or the entire resort itself (the VPC) is _only_ made up of private villas, you are getting a private villa.
 

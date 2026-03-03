@@ -1,11 +1,12 @@
 **Related:** [[AWS Lambda]], [[Amazon EFS]], [[Amazon S3]], [[AWS Direct Connect]], [[AWS site-to-site VPN]]
 **Quizzes Related:** [[SAA - Udemy - Exam 3 maarek]]
+**Categories:** [[Hybrid Cloud]]
 
 ☁️ **Mental Model:** AWS Transfer Family is like a highly secure, fully managed digital loading dock that safely receives files from delivery trucks (legacy protocols) and automatically triggers warehouse workers to unpack them the exact moment they arrive.
 
 🧠 **The Concept**
 
-Managing your own file transfer servers (like an EC2 instance running an SFTP daemon) requires patching, scaling, and handling high availability. **AWS Transfer Family** solves this by providing a ==fully managed, highly available service== for securely transferring files into and out of AWS using standard protocols (SFTP, FTPS, and FTP).
+Managing your own file transfer servers (like an EC2 instance running an SFTP daemon) requires patching, scaling, and handling high availability. **AWS Transfer Family** solves this by providing a ==fully managed, highly available service== for securely transferring files into and out of AWS using **standard protocols (SFTP, FTPS, and FTP)**.
 
 In enterprise migrations, legacy applications (like on-premises ERPs) often rely on SFTP. Transfer Family acts as the bridge, allowing you to ingest those files directly into **Amazon S3** or **Amazon EFS** without changing the client-side legacy application. By deploying an ==internal endpoint== across ==multiple Availability Zones==, you ensure the service is highly resilient, secure, and utilizes existing private network connectivity (like Direct Connect or VPN). To modernize the processing layer, ==Transfer Family Managed Workflows== can be used to instantly trigger an AWS Lambda function the moment a file upload completes, eliminating the need for slow, cumbersome periodic polling.
 
@@ -16,7 +17,7 @@ In enterprise migrations, legacy applications (like on-premises ERPs) often rely
 - **Event-Driven Processing:** Immediately executing tasks—like validating file formats, decrypting data, or moving data to a data lake—right after a file is uploaded using Managed Workflows.
     
 - **Private/Internal Transfers:** Securing file transfers purely over a private network without exposing an internet-facing endpoint, fulfilling strict enterprise security compliance.
-    
+
 
 > [!TIP] Exam "Trigger" Keywords 🎯
 > 
