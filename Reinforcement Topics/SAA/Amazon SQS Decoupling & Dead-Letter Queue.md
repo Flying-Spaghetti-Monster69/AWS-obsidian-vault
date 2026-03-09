@@ -5,7 +5,7 @@
 Amazon SQS is used to buffer and decouple applications. A classic decoupling combo for extreme transactional traffic spikes is to use SQS to decouple and buffer the purchase events asynchronously.
 
 When decoupling applications with Amazon SQS, you need a robust strategy for handling messages that repeatedly fail to process. The native architectural best practice is to use an **SQS Dead-Letter Queue (DLQ)** managed by a redrive policy on the main queue.
-
+	
 - Create a separate SQS queue to serve as the DLQ.
 - Configure the main SQS queue with a redrive policy, specifying a maximum receive count.
 - Once a message fails and exceeds that count, the main Q automatically pushes it to the DLQ.

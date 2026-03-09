@@ -12,13 +12,13 @@ Template to follow:
 
 [Service/Functionality Name]
 
-☁️ Mental Model: [A 1-sentence analogy, e.g., "RDS Proxy is like a receptionist who manages a line of people so the doctor doesn't get overwhelmed."]
+## ☁️ Mental Model: [A 1-sentence analogy, e.g., "RDS Proxy is like a receptionist who manages a line of people so the doctor doesn't get overwhelmed."]
 
-🧠 The Concept
+## 🧠 The Concept
 
 [Explain the tech clearly and make it easy to understand. Focus on the 'Problem' it solves.]
 
-🚀 When to Use It (Use Cases)
+## 🚀 When to Use It (Use Cases)
 
 [Use Case 1]
 
@@ -36,6 +36,6 @@ Template to follow:
 >
 >**The Difference:** [Clear distinction]
 
-💰 Cost & Performance Note
+## 💰 Cost & Performance Note
 
 [One tip on whether this service is expensive or helps save money.]

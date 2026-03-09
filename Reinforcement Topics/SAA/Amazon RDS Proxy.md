@@ -1,6 +1,6 @@
-# Amazon RDS Proxy
-
 **Related:** [[Amazon SQS]], [[AWS Lambda]], [[Amazon ElastiCache]], [[Amazon Aurora]], [[Amazon RDS]]
+**Quizzes Related:** [[SAA - Udemy - Exam 1 maarek]]
+**Categories:** [[High Availability]]
 
 Amazon RDS Proxy is a fully managed, highly available database proxy for Amazon RDS and Amazon Aurora. Its main job is to sit between your application and your database to handle **connection pooling**.
 
@@ -10,6 +10,7 @@ Opening and closing database connections requires a lot of memory and CPU. Under
 - **Connection Pooling:** Maintains a pool of established connections to the database and reuses them.
 - **Surge Protection:** Safely queues (throttles) incoming connection requests instead of letting them overwhelm the database.
 - **Faster Failover:** Reduces database failover times by up to 66%. Automatically routes traffic to the new standby.
+- **Aurora timeouts during high-load scenarios.**
 
 > [!TIP] Exam Spotting
 > Look for: "connection pooling", "exhausted connections", "database timeouts during spikes", "minimize connection overhead", or "Lambda integrating with RDS/Aurora".

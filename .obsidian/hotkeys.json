@@ -2,9 +2,18 @@
   "auto-moc:add-missing-linked-mentions": [
     {
       "modifiers": [
-        "Mod"
+        "Alt"
       ],
       "key": "A"
+    }
+  ],
+  "templater-obsidian:Templates/Relationships format.md": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "N"
     }
   ]
 }

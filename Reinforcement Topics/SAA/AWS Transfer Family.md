@@ -1,5 +1,5 @@
 **Related:** [[AWS Lambda]], [[Amazon EFS]], [[Amazon S3]], [[AWS Direct Connect]], [[AWS site-to-site VPN]]
-**Quizzes Related:** [[SAA - Udemy - Exam 3 maarek]]
+**Quizzes Related:** [[SAA - Udemy - Exam 3 maarek]], [[SAA - Udemy - Exam 5 maarek]]
 **Categories:** [[Hybrid Cloud]]
 
 ☁️ **Mental Model:** AWS Transfer Family is like a highly secure, fully managed digital loading dock that safely receives files from delivery trucks (legacy protocols) and automatically triggers warehouse workers to unpack them the exact moment they arrive.
