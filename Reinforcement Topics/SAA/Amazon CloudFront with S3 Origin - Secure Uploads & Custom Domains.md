@@ -37,8 +37,8 @@ graph LR
 - **White-labeled Storage Endpoints:** Providing a secure, custom-branded URL (e.g., `media.company.com`) for a B2B SaaS application where clients drop off daily data files.
 
 
-> [!TIP] Exam "Trigger" Keywords 🎯 **
-> "CloudFront with custom domain" or "HTTPS via CloudFront"** → ==ACM certificate in us-east-1==. If the answer choices mention requesting the cert in the bucket's local region (e.g., eu-west-2), cross it out immediately.
+> [!TIP] Exam "Trigger" Keywords 🎯 
+>** "CloudFront with custom domain" or "HTTPS via CloudFront"** → ==ACM certificate in us-east-1==. If the answer choices mention requesting the cert in the bucket's local region (e.g., eu-west-2), cross it out immediately.
 > 
 > **"Restrict direct S3 access" or "Secure CloudFront to S3"** → ==Origin Access Control (OAC)==. (Note: OAC is the modern replacement for the older Origin Access Identity / OAI).
 

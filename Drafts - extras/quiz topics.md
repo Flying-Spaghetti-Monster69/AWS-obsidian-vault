@@ -1,7 +1,7 @@
 # quiz 2
-- [ ] Default termination policy behavior ASG (9)
+- [x] Default termination policy behavior ASG (9)
 - [ ] Copy to use for dev in RDS (10)
-- [ ] Perfomance modes use cases for EFS (15)
+- [ ] Performance modes use cases for EFS (15)
 - [ ] Replacement for DFSR (23)
 - [ ] security lake?? (39)
 - [ ] How can you control access to API gateway, uses security groups or something else? (45)
@@ -33,9 +33,9 @@ VIF?
 - (SSL certificate) with SNI (58)
 - field level encryption in Amazon CloudFront (56)
 - trust policy (37)
-- RPO and RTO of DR options
+- [x] RPO and RTO of DR options
 - [x] when to use elasticache or read replicas (for read intensive and latency prone workflows)
-- (correct) equal cost multipath routing (28)
+- [ ] (correct) equal cost multipath routing (28)
 
 (36) (61) (53) (53) (4) 10 (33) 19 (45) (-43) 46
 
@@ -43,14 +43,14 @@ VIF?
 
 - [x] can you fucking use ASG in multiple regions? (37)
 - [x] Difference between elasticache redis and memchaced (6)
-- [ ] standby vs replica Aurora instances (21)
-- [ ] public IP and metadata command inside an EC2 [56]
+- [x] standby vs replica Aurora instances (21)
+- [x] public IP and metadata command inside an EC2 [56]
 33, 37 
 
 # quiz 6
 
-- [ ] Private hosted zones configuration (11)
-- [ ] NLB or ALB for bastion hosts (14)
+- [x] Private hosted zones configuration (11)
+- [x] NLB or ALB for bastion hosts (14)
 
 (17, polish on RDS and aurora in general) (19) (20) (22) (25??? difference??) (34) (42)
 

@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiVideo",
       "LiNotebookTabs",
       "LiBookTemplate",
       "LiArchive",
-      "LiGroup",
-      "◀"
+      "LiGroup"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -42,5 +42,6 @@
   "External Quizzes": "LiAlbum",
   "Quizzes": "LiArchive",
   "Templates": "LiBookTemplate",
-  "Notes": "LiNotebookTabs"
+  "Notes": "LiNotebookTabs",
+  "Course notes": "LiVideo"
 }

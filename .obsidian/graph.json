@@ -4,7 +4,7 @@
   "showTags": true,
   "showAttachments": true,
   "hideUnresolved": false,
-  "showOrphans": false,
+  "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [
     {
@@ -32,20 +32,20 @@
       "query": "path:\"External Quizzes/SAA\"  ",
       "color": {
         "a": 1,
-        "rgb": 1080288
+        "rgb": 5408992
       }
     }
   ],
   "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1.279158004158,
-  "lineSizeMultiplier": 0.904463357588358,
+  "textFadeMultiplier": -0.2,
+  "nodeSizeMultiplier": 1.89420478170478,
+  "lineSizeMultiplier": 0.963675935550936,
   "collapse-forces": false,
   "centerStrength": 0.535343035343035,
   "repelStrength": 10.2949584199584,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.3121475384849849,
+  "scale": 0.018269266084169206,
   "close": true
 }

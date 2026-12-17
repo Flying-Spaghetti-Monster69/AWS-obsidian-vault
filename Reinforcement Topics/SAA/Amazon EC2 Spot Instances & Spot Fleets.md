@@ -15,7 +15,7 @@ There are two primary ways to request Spot capacity:
     
 2. **Persistent Request:** AWS provisions the instance. If the instance is interrupted, the ==request opens again== and AWS tries to provision a new instance when capacity is available.   
 
-To manage at scale, you use a **Spot Fleet**. A Spot Fleet is a collection of instances that automatically attempts to ==maintain your target capacity==. If a Spot Instance in your fleet is terminated by AWS, the fleet automatically launches a replacement.
+To manage at scale, you use a **Spot Fleet**. A Spot Fleet is a collection of instances that automatically attempts to ==maintain your target capacity==. If a Spot Instance in your fleet is terminated by AWS, the fleet automatically launches a replacement **with a spot or on-demand instance**.
 
 ``` mermaid
 graph TD

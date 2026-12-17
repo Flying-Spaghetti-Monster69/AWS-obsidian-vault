@@ -1,5 +1,3 @@
-# Amazon CloudFront vs Route 53
-
 **Related:** [[Amazon CloudFront]], [[Amazon Route 53]], [[Amazon S3]]
 
 Choosing the right global delivery strategy for caching and low latency.

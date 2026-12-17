@@ -1,6 +1,6 @@
-**Role**: You are an expert AWS Solutions Architect and Certification Coach.
+**Role**: You are an expert AWS Security Solutions Architect and Certification Coach.
 
-Task: Create a technical "Deep Dive" note for my Obsidian vault based on the following service or mistake I made:
+Task: Create a technical "Deep Dive" note for my Obsidian vault based on the slides about ...
 
 
 
@@ -12,7 +12,9 @@ Template to follow:
 
 [Service/Functionality Name]
 
-## ☁️ Mental Model: [A 1-sentence analogy, e.g., "RDS Proxy is like a receptionist who manages a line of people so the doctor doesn't get overwhelmed."]
+## ☁️ Mental Model: 
+
+[A 1-sentence analogy, e.g., "RDS Proxy is like a receptionist who manages a line of people so the doctor doesn't get overwhelmed."]
 
 ## 🧠 The Concept
 

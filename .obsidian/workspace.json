@@ -4,95 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "2c1b9f7be57214eb",
+        "id": "a2d503d944307946",
         "type": "tabs",
         "children": [
           {
-            "id": "df3bbf371bf2681a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Reinforcement Topics/SAA/EC2 Instance Tenancy (VPC vs. Launch Template).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "EC2 Instance Tenancy (VPC vs. Launch Template)"
-            }
-          },
-          {
-            "id": "3ed535ab5f32b145",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Categories/Security & Identity.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Security & Identity"
-            }
-          },
-          {
-            "id": "b689434c87b766bf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tags/Amazon Redshift.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Amazon Redshift"
-            }
-          },
-          {
-            "id": "a68ce2b982280580",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Categories/Decoupling Systems.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Decoupling Systems"
-            }
-          },
-          {
-            "id": "e4016fc81b0182ca",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Categories/Cost Optimization.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cost Optimization"
-            }
-          },
-          {
-            "id": "c6df7c1cbbb1c314",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Categories/Security & Identity.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Security & Identity"
-            }
-          },
-          {
-            "id": "eaee11e7acba0cee",
+            "id": "b907f7db720a76bf",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -106,147 +22,45 @@
             }
           },
           {
-            "id": "27123214e18cc920",
+            "id": "9ebc419e3c59c390",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Drafts - extras/quiz topics.md",
+                "file": "Reinforcement Topics/SAA/Minimazing SQS cost with Long Polling (Short vs Long).md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "quiz topics"
+              "title": "Minimazing SQS cost with Long Polling (Short vs Long)"
             }
           },
           {
-            "id": "8177f59df2a8bda6",
+            "id": "32cc49ebfb8c42c6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Reinforcement Topics/SAA/AWS Organizations - Service Control Policies (SCPs).md",
+                "file": "Amazon EFS & Amazon FSx Family.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AWS Organizations - Service Control Policies (SCPs)"
-            }
-          },
-          {
-            "id": "391199d87370aef5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Reinforcement Topics/SAA/Amazon EC2 Spot Instances & Spot Fleets.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Amazon EC2 Spot Instances & Spot Fleets"
-            }
-          },
-          {
-            "id": "94984c4e4509d041",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Drafts - extras/quiz topics.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "quiz topics"
-            }
-          },
-          {
-            "id": "d41274a119d84d8e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Reinforcement Topics/SAA/Amazon ElastiCache - Redis vs Memcached.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Amazon ElastiCache - Redis vs Memcached"
-            }
-          },
-          {
-            "id": "9c651f3df85a02eb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Reinforcement Topics/SAA/Amazon ElastiCache - Redis vs Memcached.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Amazon ElastiCache - Redis vs Memcached"
-            }
-          },
-          {
-            "id": "ba8f1f0daf49e845",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Reinforcement Topics/SAA/Amazon EC2 instance connect.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Amazon EC2 instance connect"
-            }
-          },
-          {
-            "id": "fae60d85273cf656",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Drafts - extras/quiz topics.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "quiz topics"
-            }
-          },
-          {
-            "id": "c9d88be96a4d38e0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Categories/Operational Excellence.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Operational Excellence"
-            }
-          },
-          {
-            "id": "847dbe4f32094170",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Categories/Operational Excellence.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Operational Excellence"
+              "title": "Amazon EFS & Amazon FSx Family"
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -266,7 +80,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -381,13 +197,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Reinforcement Topics/SAA/Amazon EC2 Spot Instances & Spot Fleets.md",
+                "file": "Untitled 3.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Amazon EC2 Spot Instances & Spot Fleets"
+              "title": "Outline of Untitled 3"
             }
           },
           {
@@ -419,13 +235,33 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "19b0150c66fa5d0b",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "smart-connections",
+              "title": "Connections"
+            }
+          },
+          {
+            "id": "f2cf2795b3e9a97c",
+            "type": "leaf",
+            "state": {
+              "type": "smart-lookup-view",
+              "state": {},
+              "icon": "smart-lookup",
+              "title": "Lookup"
+            }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 232.5
+    "width": 322.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -436,46 +272,57 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "markdown-importer:Open format converter": false,
       "copilot:Open Copilot Chat": false,
       "index-notes:New note by copying metadata of focused note": false,
       "terminal:Open terminal": false,
       "auto-moc:AutoMOC": false,
       "obsidian-spaced-repetition:Review flashcards": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Smart Lookup: Open lookup view": false,
+      "smart-connections:Smart Connections: Open random connection": false
     }
   },
-  "active": "39b803f819ad7102",
+  "active": "32cc49ebfb8c42c6",
   "lastOpenFiles": [
-    "External Quizzes/SAA/SAA - Udemy - Exam 3 maarek.md",
-    "Drafts - extras/quiz topics.md",
-    "Reinforcement Topics/SAA/When to use Amazon FSx for NetApp ONTAP (& other FSx types).md",
-    "Reinforcement Topics/SAA/Minimazing SQS cost with Long Polling (Short vs Long).md",
-    "Notes/Amazon EBS Volume Types (IOPS vs. Throughput).md",
-    "Reinforcement Topics/SAA/AWS Directory Services - Managed Microsoft AD vs AD Connector.md",
+    "Categories/Cost Optimization.md",
     "Reinforcement Topics/SAA/Amazon SQS - Delay Queues vs Visibility Timeouts.md",
-    "Reinforcement Topics/SAA/EC2 Auto Scaling Policies (SQS Target Tracking).md",
-    "External Quizzes/SAA/SAA - Udemy - Exam 2 maarek.md",
-    "Reinforcement Topics/SAA/Default Host Management Configuration (DHMC).md",
-    "Reinforcement Topics/SAA/Amazon EC2 Spot Instances & Spot Fleets.md",
-    "External Quizzes/SAA/SAA - Udemy - Exam 4 maarek.md",
-    "Reinforcement Topics/SAA/AWS CloudFormation StackSets.md",
-    "Reinforcement Topics/SAA/When to choose Amazon FSx for Windows File Server.md",
-    "Reinforcement Topics/SAA/When to use Amazon S3 Server-Side Encryption (SSE-S3).md",
-    "Reinforcement Topics/SAA/AWS Organizations - Service Control Policies (SCPs).md",
-    "Pasted image 20260308012332.png",
-    "Tags/AWS Directory Services.md",
-    "External Quizzes/SAA/SAA - Skill builder - official practice exam.md",
-    "External Quizzes/SAA/SAA - Udemy - Exam 1 maarek.md",
-    "Reinforcement Topics/SAA/Route 53 - CNAME vs Alias Records.md",
-    "Reinforcement Topics/SAA/Amazon ElastiCache - Redis vs Memcached.md",
-    "Notes",
-    "Tags/AWS CloudFormation.md",
-    "Reinforcement Topics/SAA/EC2 Auto Scaling with SQS (Target Tracking via Custom Metric).md",
-    "Reinforcement Topics/SAA/Amazon RDS Proxy.md",
-    "Categories/Migrations.md",
+    "Tags/Amazon SQS.md",
+    "Reinforcement Topics/SAA/Amazon SQS Decoupling & Dead-Letter Queue.md",
+    "SAA Notes.md",
+    "Reinforcement Topics/SAA/Amazon SQS Temporary Queues.md",
+    "Reinforcement Topics/SAA/S3 Lifecycle Transitions & Transfer Acceleration.md",
+    "Tags/Amazon S3.md",
+    "Reinforcement Topics/SAA/EC2 Instance Tenancy (VPC vs. Launch Template).md",
+    "Categories/Security & Identity.md",
+    "Tags/Amazon Redshift.md",
     "Categories/Decoupling Systems.md",
+    "Drafts - extras/quiz topics.md",
+    "Reinforcement Topics/SAA/AWS Organizations - Service Control Policies (SCPs).md",
+    "Notes/Amazon EBS Volume Types (IOPS vs. Throughput).md",
+    "Reinforcement Topics/SAA/High Availability for Legacy EC2 Workloads (Multi-AZ vs. Single-AZ ASG).md",
+    "Reinforcement Topics/SAA/AWS Control Tower vs. AWS Organizations & Shared Networking.md",
+    "Templates/Note making prompt SCS.md",
+    "Untitled 2.md",
+    "Untitled 3.md",
+    "Reinforcement Topics/SAA/Amazon ElastiCache - Redis vs Memcached.md",
+    "Reinforcement Topics/SAA/Amazon EC2 instance connect.md",
+    "Categories/Operational Excellence.md",
+    "Reinforcement Topics/SAA/Amazon CloudFront Signed URLs & Signed Cookies.md",
+    "Untitled 5.md",
+    "Reinforcement Topics/SAA/Amazon CloudFront vs Route 53.md",
+    "Pasted image 20260308012332.png",
+    "Course notes/SCS",
+    "Course notes",
+    "Pasted image 20260310151901.png",
+    "Pasted image 20260301170941.png",
+    "read-replicas-rds-comparison.jpg",
+    "Untitled.canvas",
+    "Pasted image 20260310151829.png",
+    "image-2.png",
+    "AI",
+    "Notes",
     "Screenshots questions/AWS-BenchPrep9.png.part",
     "Screenshots questions/AWS-BenchPrep9.png",
     "Screenshots questions/AWS-BenchPrep8.png.part",
@@ -483,18 +330,9 @@
     "Screenshots questions/AWS-BenchPrep7.png",
     "Screenshots questions/AWS-BenchPrep6.png.part",
     "Screenshots questions/AWS-BenchPrep6.png",
-    "read-replicas-rds-comparison.jpg",
-    "Screenshots questions/AWS-BenchPrep5.png",
     "Screenshots questions/TestSolutionsArchitect-5.pdf",
     "Screenshots questions/TestSolutionsArchitect-4.pdf",
     "Untitled.base",
-    "Pasted image 20260301170941.png",
-    "Screenshots questions/AWS-BenchPrep.png",
-    "Screenshots questions/AWS-BenchPrep2.png",
-    "Templates",
-    "Screenshots questions/TestSolutionsArchitect-1.pdf",
-    "External Quizzes/SAA",
-    "Untitled.canvas",
     "Untitled 1.canvas"
   ]
 }

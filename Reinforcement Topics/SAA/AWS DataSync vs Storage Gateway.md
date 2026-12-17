@@ -1,6 +1,6 @@
 # AWS DataSync vs Storage Gateway
 
-**Related:** [[Amazon S3]], [[Amazon EFS]], [[Amazon FSx]], [[AWS Storage Gateway]]
+**Related:** [[Amazon S3]], [[Amazon EFS]], [[Amazon FSx]], [[Tags/AWS Storage Gateway]]
 
 Two distinct ways to manage hybrid data.
 - **AWS DataSync:** Used for migrating or continuously replicating large bulk amounts of data between on-premises storage (NFS, SMB) and AWS. 
