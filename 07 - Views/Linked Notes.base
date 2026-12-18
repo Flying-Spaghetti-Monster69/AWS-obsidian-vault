@@ -1,0 +1,17 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - '!file.inFolder("90 - Templates")'
+    - '!file.inFolder("99 - Archive")'
+    - 'file.hasLink(this.file)'
+views:
+  - type: table
+    name: References
+    order:
+      - file.name
+      - note.type
+      - note.certifications
+      - note.status
+    sort:
+      - property: file.name
+        direction: ASC

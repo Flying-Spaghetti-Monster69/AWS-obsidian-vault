@@ -34,14 +34,14 @@
     "debugMode": false,
     "useInternalPlugins": false
   },
-  "Tags": "LiTags",
-  "Screenshots questions": "LiScreenShare",
-  "Drafts - extras": "◀",
-  "Categories": "LiGroup",
-  "Reinforcement Topics": "LiFileXcorner",
-  "External Quizzes": "LiAlbum",
-  "Quizzes": "LiArchive",
-  "Templates": "LiBookTemplate",
-  "Notes": "LiNotebookTabs",
-  "Course notes": "LiVideo"
+  "03 - Services": "LiTags",
+  "91 - Attachments/Exam Screenshots": "LiScreenShare",
+  "98 - Inbox": "◀",
+  "04 - Categories": "LiGroup",
+  "02 - Knowledge Base": "LiFileXcorner",
+  "01 - Certifications/SAA-C03": "LiAlbum",
+  "01 - Certifications/SAA-C03/Practice Exams": "LiArchive",
+  "90 - Templates": "LiBookTemplate",
+  "02 - Knowledge Base/Storage": "LiNotebookTabs",
+  "01 - Certifications": "LiVideo"
 }

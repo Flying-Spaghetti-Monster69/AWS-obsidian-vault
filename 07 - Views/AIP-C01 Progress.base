@@ -1,0 +1,103 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - '!file.inFolder("90 - Templates")'
+    - '!file.inFolder("99 - Archive")'
+    - '!file.inFolder("98 - Inbox")'
+    - 'note.status != "archived"'
+    - 'list(note.certifications).contains("AIP-C01")'
+views:
+  - type: table
+    name: Concepts
+    filters:
+      and:
+        - 'note.type == "concept"'
+        - 'file.inFolder("02 - Knowledge Base")'
+    order:
+      - file.name
+      - note.confidence
+      - note.certifications
+      - note.services
+      - note.categories
+      - note.status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Course notes
+    filters:
+      and:
+        - 'note.type == "course"'
+        - 'file.inFolder("01 - Certifications")'
+    order:
+      - file.name
+      - note.provider
+      - note.course
+      - note.section
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Labs
+    filters:
+      and:
+        - 'note.type == "lab"'
+        - 'file.inFolder("05 - Labs")'
+    order:
+      - file.name
+      - note.status
+      - note.estimated_hours
+      - note.actual_hours
+      - note.services
+      - note.cost_usd
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Practice exams
+    filters:
+      and:
+        - 'note.type == "exam"'
+        - 'file.inFolder("01 - Certifications")'
+    order:
+      - file.name
+      - note.certifications
+      - note.provider
+      - note.attempt
+      - note.date
+      - note.score
+      - note.total_questions
+    sort:
+      - property: note.date
+        direction: DESC
+      - property: note.attempt
+        direction: DESC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Mistakes
+    filters:
+      and:
+        - 'note.type == "exam_mistake"'
+        - 'file.inFolder("01 - Certifications")'
+    order:
+      - file.name
+      - note.error_type
+      - note.related_exams
+      - note.services
+      - note.status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Flashcards
+    filters:
+      and:
+        - 'note.type == "flashcards"'
+        - 'file.inFolder("06 - Flashcards")'
+    order:
+      - file.name
+      - note.services
+    sort:
+      - property: file.name
+        direction: ASC

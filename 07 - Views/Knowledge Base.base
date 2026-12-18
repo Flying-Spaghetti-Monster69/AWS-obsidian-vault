@@ -1,0 +1,67 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.inFolder("02 - Knowledge Base")'
+    - 'note.type == "concept"'
+    - 'note.status != "archived"'
+views:
+  - type: table
+    name: By confidence
+    groupBy:
+      property: note.confidence
+      direction: ASC
+    order:
+      - file.name
+      - note.confidence
+      - note.certifications
+      - note.services
+      - note.categories
+      - note.status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: By certification
+    groupBy:
+      property: note.certifications
+      direction: ASC
+    order:
+      - file.name
+      - note.confidence
+      - note.certifications
+      - note.services
+      - note.categories
+      - note.status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: By category
+    groupBy:
+      property: note.categories
+      direction: ASC
+    order:
+      - file.name
+      - note.confidence
+      - note.certifications
+      - note.services
+      - note.categories
+      - note.status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: By status
+    groupBy:
+      property: note.status
+      direction: ASC
+    order:
+      - file.name
+      - note.confidence
+      - note.certifications
+      - note.services
+      - note.categories
+      - note.status
+    sort:
+      - property: file.name
+        direction: ASC

@@ -1,0 +1,14 @@
+filters:
+  and:
+    - file.hasLink("04 - Categories/Cost Optimization.md")
+views:
+  - type: table
+    name: Table
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC

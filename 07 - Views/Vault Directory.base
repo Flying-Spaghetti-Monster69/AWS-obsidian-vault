@@ -1,0 +1,94 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+views:
+  - type: table
+    name: Services
+    filters:
+      and:
+        - 'file.inFolder("03 - Services")'
+    order:
+      - file.name
+      - note.categories
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Categories
+    filters:
+      and:
+        - 'file.inFolder("04 - Categories")'
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Inbox
+    filters:
+      and:
+        - 'file.inFolder("98 - Inbox")'
+    order:
+      - file.name
+      - note.type
+      - note.status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Flashcards
+    filters:
+      and:
+        - 'file.inFolder("06 - Flashcards")'
+    order:
+      - file.name
+      - note.certifications
+      - note.services
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Templates
+    filters:
+      and:
+        - 'file.inFolder("90 - Templates/Notes")'
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: AI prompts
+    filters:
+      and:
+        - 'file.inFolder("90 - Templates/AI Prompts")'
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: SAA practice
+    filters:
+      and:
+        - 'file.inFolder("01 - Certifications/SAA-C03/Practice Exams")'
+    order:
+      - file.name
+      - note.provider
+      - note.date
+      - note.score
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: SAA mistakes
+    filters:
+      and:
+        - 'file.inFolder("01 - Certifications/SAA-C03/Exam Mistakes")'
+    order:
+      - file.name
+      - note.error_type
+      - note.related_exams
+    sort:
+      - property: file.name
+        direction: ASC

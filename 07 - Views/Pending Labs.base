@@ -1,0 +1,21 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.inFolder("05 - Labs")'
+    - 'note.type == "lab"'
+    - 'note.status == "pending" || note.status == "in_progress"'
+views:
+  - type: table
+    name: Open labs
+    order:
+      - file.name
+      - note.status
+      - note.estimated_hours
+      - note.actual_hours
+      - note.services
+      - note.cost_usd
+    sort:
+      - property: note.status
+        direction: ASC
+      - property: file.name
+        direction: ASC

@@ -1,0 +1,42 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.inFolder("01 - Certifications")'
+    - 'note.type == "exam"'
+    - 'note.status != "archived"'
+views:
+  - type: table
+    name: Latest attempts
+    order:
+      - file.name
+      - note.certifications
+      - note.provider
+      - note.attempt
+      - note.date
+      - note.score
+      - note.total_questions
+    sort:
+      - property: note.date
+        direction: DESC
+      - property: note.attempt
+        direction: DESC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: By certification
+    groupBy:
+      property: note.certifications
+      direction: ASC
+    order:
+      - file.name
+      - note.certifications
+      - note.provider
+      - note.attempt
+      - note.date
+      - note.score
+      - note.total_questions
+    sort:
+      - property: note.date
+        direction: DESC
+      - property: file.name
+        direction: ASC

@@ -1,3 +1,6 @@
 {
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "91 - Attachments/Images",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "98 - Inbox"
 }

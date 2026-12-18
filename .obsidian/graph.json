@@ -8,28 +8,28 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:\"Reinforcement Topics\"  ",
+      "query": "path:\"02 - Knowledge Base\"",
       "color": {
         "a": 1,
         "rgb": 15814752
       }
     },
     {
-      "query": "path:Tags  ",
+      "query": "path:\"03 - Services\"",
       "color": {
         "a": 1,
         "rgb": 16750848
       }
     },
     {
-      "query": "path:Categories  ",
+      "query": "path:\"04 - Categories\"",
       "color": {
         "a": 1,
         "rgb": 3080045
       }
     },
     {
-      "query": "path:\"External Quizzes/SAA\"  ",
+      "query": "path:\"01 - Certifications/SAA-C03/Practice Exams\"",
       "color": {
         "a": 1,
         "rgb": 5408992

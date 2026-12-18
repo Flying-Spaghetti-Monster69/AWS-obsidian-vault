@@ -1,0 +1,20 @@
+{
+  "types": {
+    "services": "multitext",
+    "certifications": "multitext",
+    "categories": "multitext",
+    "related": "multitext",
+    "related_exams": "multitext",
+    "confidence": "number",
+    "score": "number",
+    "total_questions": "number",
+    "attempt": "number",
+    "estimated_hours": "number",
+    "actual_hours": "number",
+    "cost_usd": "number",
+    "date": "date",
+    "tags": "tags",
+    "aliases": "aliases",
+    "cssclasses": "multitext"
+  }
+}

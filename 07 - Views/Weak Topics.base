@@ -1,0 +1,40 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.inFolder("02 - Knowledge Base")'
+    - 'note.type == "concept"'
+    - 'note.status != "archived"'
+views:
+  - type: table
+    name: Needs review
+    filters:
+      and:
+        - 'note.confidence >= 1'
+        - 'note.confidence <= 3'
+    order:
+      - file.name
+      - note.confidence
+      - note.certifications
+      - note.services
+      - note.categories
+      - note.status
+    sort:
+      - property: note.confidence
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Unassessed
+    filters:
+      and:
+        - 'note.confidence == null'
+    order:
+      - file.name
+      - note.confidence
+      - note.certifications
+      - note.services
+      - note.categories
+      - note.status
+    sort:
+      - property: file.name
+        direction: ASC

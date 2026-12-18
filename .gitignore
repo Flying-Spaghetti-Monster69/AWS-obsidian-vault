@@ -1,0 +1,13 @@
+# Local state. Already tracked settings and caches stay tracked.
+.obsidian/workspace*.json
+.obsidian/cache/
+.obsidian/.cache/
+.obsidian/plugins/*/node_modules/
+.smart-env/multi/
+.smart-env/embedding_models/
+.smart-env/event_logs/
+.trash/
+*.part
+*.swp
+.DS_Store
+Thumbs.db
